@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Dashboard — Projects</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+
+</head>
+
+<body>
+    <div class="container">
+        <!-- LEFT SIDEBAR -->
+        <nav class="sidebar">
+            <div class="brand">
+
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                    <title>Dashboard</title>
+                    <path d="M13,3V9H21V3M13,21H21V11H13M3,21H11V15H3M3,13H11V3H3V13Z" />
+                </svg>
+
+                <div class="brand-title">Dashboard</div>
+            </div>
+
+            <ul class="nav">
+                <li class="nav-item"><img class="nav-icon" src="assets/home.svg" alt=""><span
+                        class="sidebar-nav">Home</span></li>
+                <li class="nav-item"><img class="nav-icon" src="assets/account.svg" alt=""><span
+                        class="sidebar-nav">Profile</span></li>
+                <li class="nav-item"><img class="nav-icon" src="assets/message.svg" alt=""><span
+                        class="sidebar-nav">Messages</span></li>
+                <li class="nav-item"><img class="nav-icon" src="assets/history.svg" alt=""><span
+                        class="sidebar-nav">History</span>
+                </li>
+                <li class="nav-item"><img class="nav-icon" src="assets/file-multiple.svg" alt=""><span
+                        class="sidebar-nav">Tasks</span>
+                </li>
+                <li class="nav-item "><img class="nav-icon" src="assets/account-multiple.svg" alt=""><span
+                        class="sidebar-nav">Communities</span>
+                </li>
+                <li class="spacer"></li>
+                <li class="nav-item"><img class="nav-icon" src="assets/cog.svg" alt=""><span
+                        class="sidebar-nav">Settings</span></li>
+                <li class="nav-item "><img class="nav-icon" src="assets/file-question-outline.svg" alt=""><span
+                        class="sidebar-nav">Support</span></li>
+                <li class="nav-item "><img class="nav-icon" src="assets/shield-lock-outline.svg" alt=""><span
+                        class="sidebar-nav">Privacy</span></li>
+            </ul>
+        </nav>
+
+        <!-- Header -->
+        <header class="topbar">
+            <div class="first-row">
+                <div class="search">
+                    <img class="header-icon" src="assets/magnify.svg" alt="">
+                    <input type="search" placeholder="Search projects...">
+                </div>
+
+                <div class="user">
+                    <img class="header-icon" src="assets/bell-ring-outline.svg" alt="">
+                    <img src="https://i.pinimg.com/736x/1c/fb/63/1cfb63becb0ecf9068a395e8eec4d4d0.jpg" alt=""
+                        class="user-pic">
+                    <span class="user-name">Laraib Afridi</span>
+
+                </div>
+            </div>
+
+            <div class="second-row">
+                <div class="user-container">
+                    <img src="https://i.pinimg.com/736x/1c/fb/63/1cfb63becb0ecf9068a395e8eec4d4d0.jpg" alt=""
+                        class="user-pic-wide">
+
+                    <div class="user-info">
+                        <div class="msg-container">
+                            <span class="msg">Hi there,</span>
+                        </div>
+
+                        <div class="user-info-container">
+                            <span class="name">Laraib Afridi</span>
+                            <span class="username">(@laraibafridi) </span>
+                        </div>
+
+                    </div>
+
+                </div>
+                <div class="top-actions">
+                    <button class="btn ">New</button>
+                    <button class="btn">Upload</button>
+                    <button class="btn ">Share</button>
+                </div>
+
+            </div>
+        </header>
+
+        <!-- MAIN CONTENT -->
+        <main class="main">
+
+            <section class="projects-section">
+                <h2 class="section-title">Your Projects</h2>
+
+                <div class="projects-grid">
+                    <!-- Card 1 -->
+                    <article class="card">
+                        <div class="card-accent"></div>
+                        <div class="card-body">
+                            <h3 class="card-title">Super Cool Project</h3>
+                            <p class="card-desc">Sed tempus ut lacus ut scelerisque. Suspendisse sollicitudin nibh erat,
+                                id facilisis felis accumsan nec.</p>
+                            <div class="card-actions">
+                                <img src="assets/star-plus-outline.svg" alt="" class="actions-icon">
+                                <img src="assets/eye-plus-outline.svg" alt="" class="actions-icon">
+                                <img src="assets/emoticon-outline.svg" alt="" class="actions-icon">
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="card">
+                        <div class="card-accent"></div>
+                        <div class="card-body">
+                            <h3 class="card-title">Less Cool Project</h3>
+                            <p class="card-desc">Nullam condimentum ipsum ut lectus vehicula consectetur. Quisque sed
+                                dolor tincidunt.</p>
+                            <div class="card-actions">
+                                <img src="assets/star-plus-outline.svg" alt="" class="actions-icon">
+                                <img src="assets/eye-plus-outline.svg" alt="" class="actions-icon">
+                                <img src="assets/emoticon-outline.svg" alt="" class="actions-icon">
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="card">
+                        <div class="card-accent"></div>
+                        <div class="card-body">
+                            <h3 class="card-title">Impossible App</h3>
+                            <p class="card-desc">In hac habitasse platea dictumst. Vivamus dictum rutrum arcu, a
+                                placerat velit sagittis id.</p>
+                            <div class="card-actions">
+                                <img src="assets/star-plus-outline.svg" alt="" class="actions-icon">
+                                <img src="assets/eye-plus-outline.svg" alt="" class="actions-icon">
+                                <img src="assets/emoticon-outline.svg" alt="" class="actions-icon">
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 4 -->
+                    <article class="card">
+                        <div class="card-accent"></div>
+                        <div class="card-body">
+                            <h3 class="card-title">Easy Peasy App</h3>
+                            <p class="card-desc">Etiam cursus eros ac efficitur fringilla. Vestibulum dignissim urna
+                                eget accumsan aliquam.</p>
+                            <div class="card-actions">
+                                <img src="assets/star-plus-outline.svg" alt="" class="actions-icon">
+                                <img src="assets/eye-plus-outline.svg" alt="" class="actions-icon">
+                                <img src="assets/emoticon-outline.svg" alt="" class="actions-icon">
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 5 -->
+                    <article class="card">
+                        <div class="card-accent"></div>
+                        <div class="card-body">
+                            <h3 class="card-title">Ad Blocker</h3>
+                            <p class="card-desc">Quisque eget rutrum nisl. Nam augue justo, cursus vitae metus vel,
+                                pharetra hendrerit felis.</p>
+                            <div class="card-actions">
+                                <img src="assets/star-plus-outline.svg" alt="" class="actions-icon">
+                                <img src="assets/eye-plus-outline.svg" alt="" class="actions-icon">
+                                <img src="assets/emoticon-outline.svg" alt="" class="actions-icon">
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 6 -->
+                    <article class="card">
+                        <div class="card-accent"></div>
+                        <div class="card-body">
+                            <h3 class="card-title">Money Maker</h3>
+                            <p class="card-desc">Praesent convallis, libero quis congue elementum, nunc ante faucibus
+                                sapien, ac scelerisque tortor purus sit amet ex.</p>
+                            <div class="card-actions">
+                                <img src="assets/star-plus-outline.svg" alt="" class="actions-icon">
+                                <img src="assets/eye-plus-outline.svg" alt="" class="actions-icon">
+                                <img src="assets/emoticon-outline.svg" alt="" class="actions-icon">
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <!-- RIGHT SIDEBAR -->
+        <aside class="rightbar">
+            <div class="box announcements">
+                <h2>Announcements</h2>
+                <div class="list">
+                    <ul>
+                        <li><strong>Site Maintenance</strong>
+                            <p>Vestibulum condimentum tellus lacus, in accumsan elit maximus ac.</p>
+                        </li>
+
+                        <li><strong>Community Share Day</strong>
+                            <p>Nam vel lectus tincidunt, rutrum nulla eu, ornare libero.</p>
+                        </li>
+
+                        <li><strong>Updated Privacy Policy</strong>
+                            <p>Phasellus efficitur nisi eget elit consectetur.</p>
+                        </li>
+
+                    </ul>
+
+                </div>
+            </div>
+
+            <div class="box-trending">
+                <h2>Trending</h2>
+                <div class="box-list">
+                    <ul class="trending-list">
+                        <li><img src="https://i.pravatar.cc/36?img=8" alt="">
+                            <div>
+                                <span>@jordan</span>
+                                <small>New AI Tool</small>
+                            </div>
+                        </li>
+                        <li><img src="https://i.pravatar.cc/36?img=5" alt="">
+                            <div>
+                                <span>@sophia</span>
+                                <small>World Peace Builder</small>
+                            </div>
+                        </li>
+                        <li><img src="https://i.pravatar.cc/36?img=12" alt="">
+                            <div>
+                                <span>@michael</span>
+                                <small>Design Trends</small>
+                            </div>
+                        </li>
+                        <li><img src="https://i.pravatar.cc/36?img=2" alt="">
+
+                            <div>
+                                <span>@emma</span>
+                                <small>New Framework</small>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </aside>
+    </div>
+</body>
+
+</html>
